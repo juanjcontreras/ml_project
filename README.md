@@ -180,7 +180,7 @@ proba = model.predict_proba(X_new)[:, 1]   # risk of (pre)diabetes
 
 | Name | Role |
 |---|---|---|
-| Juan Contreras | *[Data Analyst]* |
-| Erzsebet Fuzes | *[Data Analyst]* |
+| Juan Contreras | Data Analyst |
+| Erzsebet Fuzes | Data Analyst |
 | Catarina Macedo | Data Analyst |
 | Francisco Reis | Data Analyst|
